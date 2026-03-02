@@ -1,0 +1,32 @@
+# Node/Vue
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+
+# Vite/Vue cache
+.vite/
+.cache/
+.eslintcache
+
+# Go
+bin/
+out/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+*.log
+go.work
+go.work.sum
+vendor/
